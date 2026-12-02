@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/ghostchat/",
+      "destination": "https://ghostchat.sapienx.app/",
+      "permanent": true
+    },
+    {
+      "source": "/ghostchat/privacy-policy/",
+      "destination": "https://ghostchat.sapienx.app/privacy-policy/",
+      "permanent": true
+    },
+    {
       "source": "/ghostchat/:path*",
       "destination": "https://ghostchat.sapienx.app/:path*",
       "permanent": true
