@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/ghostchat/:path*",
+      "destination": "https://ghostchat.sapienx.app/:path*",
+      "permanent": true
+    }
+  ]
+}
